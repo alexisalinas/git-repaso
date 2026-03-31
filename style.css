@@ -2,3 +2,8 @@ body {
     background-color: #da6363;
     font-family: Arial, sans-serif;
 }
+h1 {
+    color: #fff;
+    text-align: center;
+    margin-top: 50px;
+}
